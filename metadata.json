@@ -1,0 +1,6 @@
+{
+  "name": "লুডোপলি ফিট কনস্টিলেট বয়েজ",
+  "description": "Ludopoly ft. Constellate Boys — Ludo + Monopoly hybrid campus board game with 19 friend Power-Ups, Tap-to-Inspect UI, 3 Doctors Assessment, and Savage Bangla-English dialogues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
